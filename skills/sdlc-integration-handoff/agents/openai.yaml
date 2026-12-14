@@ -1,4 +1,4 @@
 interface:
   display_name: "集成对接与交付"
-  short_description: "对照实际实现整理接入说明，跟踪理解确认、联调和交付证据"
-  default_prompt: "使用 $sdlc-integration-handoff 对照实现和批次验收材料生成对接说明，并列出真实联调状态。"
+  short_description: "按实际版本写接入说明、核对联调进度，或代拟发给同事的消息"
+  default_prompt: "$sdlc-integration-handoff 帮我写清接入步骤，标出还没验证的地方。"

@@ -1,4 +1,4 @@
 interface:
   display_name: "分批交付规划"
-  short_description: "按可检查的业务结果拆分批次，记录测试判据、边界和放行条件"
-  default_prompt: "使用 $sdlc-delivery-planning 按可独立验证的业务结果拆批，列出各批边界及验收条件。"
+  short_description: "把工作拆成能单独验收的几批，说明先做什么、每批怎么验"
+  default_prompt: "$sdlc-delivery-planning 帮我安排开发顺序，说明每批怎么验。"

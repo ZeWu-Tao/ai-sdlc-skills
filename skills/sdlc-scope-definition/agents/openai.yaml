@@ -1,4 +1,4 @@
 interface:
   display_name: "交付范围界定"
-  short_description: "明确功能交付责任、排除项、上下游依赖和验收的具体边界"
-  default_prompt: "使用 $sdlc-scope-definition 列清我方负责的功能及影响范围，标明外部依赖和验收责任。"
+  short_description: "按能验收的结果分工，列清我方交什么、哪些需要别人配合"
+  default_prompt: "$sdlc-scope-definition 说清这次我们负责什么、谁来验收。"

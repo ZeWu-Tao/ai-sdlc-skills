@@ -1,4 +1,4 @@
 interface:
   display_name: "批次实施与验收"
-  short_description: "实施当前获准批次，提交关联版本的验证证据并等待人工验收"
-  default_prompt: "使用 $sdlc-batch-execution 核对本批计划和授权，并按本次请求交付当前批次的结果。"
+  short_description: "按已获准的范围完成本批开发和测试，说明验证结果和还没测的部分"
+  default_prompt: "$sdlc-batch-execution 按已确认的计划完成本批，告诉我怎么验收。"
